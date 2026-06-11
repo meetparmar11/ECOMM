@@ -1,0 +1,46 @@
+:root {
+    --brand-primary: #2563eb;
+    --brand-dark: #1e293b;
+    --brand-accent: #f59e0b;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+    border: 1px solid #dbeafe;
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card,
+.form-card {
+    border: 1px solid #e2e8f0;
+}
+
+.page-header {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.badge-stock {
+    font-size: 0.75rem;
+}
+
+footer {
+    margin-top: auto;
+}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Edit Product | {{ SITE_NAME }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <div class="card form-card shadow rounded-4 p-4">
+            <h2 class="mb-4">Edit Product</h2>
+            <form method="post">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <div class="d-flex gap-2 mt-3">
+                    <button type="submit" class="btn btn-primary">Update Product</button>
+                    <a href="{% url 'product-list' %}" class="btn btn-outline-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
